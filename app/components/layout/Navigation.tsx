@@ -90,17 +90,17 @@ export const Navigation = ({
     },
     { id: 'services', label: 'SERVICES', href: '/services' },
     { id: 'contact', label: 'CONTACT US', href: '/contact' },
-    { 
-      id: 'blog', 
-      label: 'BLOG', 
-      href: '/blog',
-      // dropdown: [
-      //   { id: 'blog-main', label: 'Blog Home', href: '/blog' },
-      //   { id: 'blog-v1', label: 'Holographic Grid', href: '/blog/variation-1' },
-      //   { id: 'blog-v2', label: 'Cyber Grid', href: '/blog/variation-2' },
-      //   { id: 'blog-v3', label: 'Timeline Helix', href: '/blog/variation-3' },
-      // ]
-    },
+    // { 
+    //   id: 'blog', 
+    //   label: 'BLOG', 
+    //   href: '/blog',
+    //   // dropdown: [
+    //   //   { id: 'blog-main', label: 'Blog Home', href: '/blog' },
+    //   //   { id: 'blog-v1', label: 'Holographic Grid', href: '/blog/variation-1' },
+    //   //   { id: 'blog-v2', label: 'Cyber Grid', href: '/blog/variation-2' },
+    //   //   { id: 'blog-v3', label: 'Timeline Helix', href: '/blog/variation-3' },
+    //   // ]
+    // },
   ],
   logoText = 'SOCH',
   activeSection = 'home',
