@@ -12,6 +12,7 @@ import {
 } from '../components';
 
 
+
 // Animation hook for scroll animations
 const useScrollAnimation = () => {
   const [isVisible, setIsVisible] = useState<Record<string, boolean>>({});
