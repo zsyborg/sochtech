@@ -9,6 +9,8 @@ import { GoogleAnalytics } from '@next/third-parties/google'
 
 
 async function applyCursor(selector: string, aniUrl: string | URL | Request) {
+    if (typeof document === 'undefined') return;
+    
     const response = await fetch(aniUrl);
     const data = new Uint8Array(await response.arrayBuffer());
 
@@ -18,7 +20,10 @@ async function applyCursor(selector: string, aniUrl: string | URL | Request) {
     document.head.appendChild(style);
 }
 
-applyCursor('.ani-cursor', '/cursors/01.ani');
+// Only apply cursor on client-side
+if (typeof document !== 'undefined') {
+  applyCursor('.ani-cursor', '/cursors/01.ani');
+}
 // const animatorsSettings: AnimatorGeneralProviderSettings = {
 //   // Durations in seconds.
 //   duration: {

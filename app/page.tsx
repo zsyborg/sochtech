@@ -1,7 +1,6 @@
 'use client';
 
 import React, { type ReactElement, useState, useEffect } from 'react';
-import { useRouter } from 'next/navigation';
 import { BG_COLORS, NEON_COLORS } from './lib/theme';
 
 // Import from modular components
@@ -22,7 +21,10 @@ import {convertAniBinaryToCSS} from 'ani-cursor';
 
 
 
+// Only apply cursor on client-side
 async function applyCursor(selector: string, aniUrl: string | URL | Request) {
+    if (typeof document === 'undefined') return;
+    
     const response = await fetch(aniUrl);
     const data = new Uint8Array(await response.arrayBuffer());
 
@@ -39,11 +41,10 @@ async function applyCursor(selector: string, aniUrl: string | URL | Request) {
  * Uses modular components for better maintainability.
 */
 export default function SciFiHomepage(): ReactElement {
-  const router = useRouter();
   const [activeSection, setActiveSection] = useState<string>('hero');
 
-  const onPrimaryCtaClick = () => router.push('/services');
-  const onSecondaryCtaClick = () => router.push('/about');
+  const onPrimaryCtaClick = () => { window.location.href = '/services/'; };
+  const onSecondaryCtaClick = () => { window.location.href = '/about/'; };
 
   // Intersection Observer for scroll tracking
   useEffect(() => {

@@ -47,12 +47,6 @@ export default function ContactPage() {
       description: '',
     },
     {
-      icon: '📞',
-      title: 'Phone',
-      value: '+91 9167021410',
-      description: '',
-    },
-    {
       icon: '📍',
       title: 'Headquarters',
       value: 'Mumbai, India',

@@ -287,17 +287,7 @@ export const Footer = ({
                   info@sochtechnologies.com
                 </a>
               </p>
-              <p style={{ marginBottom: '8px' }}>
-                <span style={{ color: NEON_COLORS.cyan }}>Phone:</span>{' '}
-                <a
-                  href="tel:+919167021410"
-                  style={{ color: 'rgba(255, 255, 255, 0.6)', textDecoration: 'none' }}
-                  onMouseEnter={handleMouseEnter}
-                  onMouseLeave={handleMouseLeave}
-                >
-                  +91 9167021410
-                </a>
-              </p>
+
               <p>
                 <span style={{ color: NEON_COLORS.cyan }}>Location:</span>{' '}
                 Mumbai, India

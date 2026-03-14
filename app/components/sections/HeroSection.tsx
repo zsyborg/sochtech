@@ -1,4 +1,4 @@
-import React, { useState, useEffect, type ReactElement } from 'react';
+import React, { type ReactElement } from 'react';
 import { motion } from 'framer-motion';
 import { NeonButton } from '../ui/NeonButton';
 import { AnimatedFrame } from '../ui/AnimatedFrame';
@@ -66,11 +66,7 @@ export const HeroSection = ({
     { color: NEON_COLORS.green, label: 'SECURITY', sublabel: 'ENABLED' },
   ],
 }: HeroSectionProps): ReactElement => {
-  const [titleVisible, setTitleVisible] = useState(false);
-
-  useEffect(() => {
-    setTimeout(() => setTitleVisible(true), 100);
-  }, []);
+  const titleVisible = true;
 
   return (
     <section

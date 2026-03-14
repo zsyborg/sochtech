@@ -115,7 +115,6 @@ export default function AboutPage() {
     "name": "Soch Technologies",
     "image": "https://sochtechnologies.com/artificial-intelligence.png",
     "url": "https://sochtechnologies.com",
-    "telephone": "+91-9167021410",
     "description": "Soch Technologies is a digital IT agency providing web development, mobile apps, SEO, cloud solutions & Web 3 based Solutions.",
     
     "address": {
